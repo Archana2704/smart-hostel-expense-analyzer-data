@@ -1,0 +1,11 @@
+date,category,amount,payment_mode
+01-04-2026,food,120,cash
+01-04-2026,travel,50,upi
+02-04-2026,entertainment,200,card
+02-04-2026,food,80,upi
+03-04-2026,shopping,500,card
+03-04-2026,travel,60,cash
+04-04-2026,food,150,upi
+04-04-2026,entertainment,100,cash
+05-04-2026,shopping,300,card
+05-04-2026,food,90,upi
